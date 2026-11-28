@@ -1,6 +1,6 @@
 // Předvykreslení úvodní stránky do HTML při sestavení (jen trasa "/")
 import { renderToString } from "react-dom/server";
-import { StaticRouter } from "react-router-dom/server";
+import { StaticRouter } from "react-router-dom";
 import { HelmetProvider } from "react-helmet-async";
 import { AppRoutes } from "./App";
 

@@ -358,6 +358,103 @@
         }
       ],
       "verdict": "PARTIAL – 2 opravy doloženy na produkci, 1 NOT CHECKED"
+    },
+    {
+      "audit_id": "AUDIT-2026-11-28-G-pre-deploy",
+      "date": "2026-11-28",
+      "timestamp_utc": "2026-11-28T14:32:00Z",
+      "project": "galimatyas-sumperk.cz",
+      "type": "pre-deploy-audit (pass 1 -> fixes -> pass 2)",
+      "skill": "pre-deploy-audit-final (včetně doplňků 26./27. 11. 2026)",
+      "base_commit_sha": "b95da4b4b334b7392693b6ded9d24c0d62326fc1",
+      "deploy_id": "NOT CHECKED",
+      "production_url": "https://galimatyas-sumperk.cz/",
+      "decision": "DEPLOY S UPOZORNĚNÍM",
+      "ready_for_deploy": true,
+      "risk_score": {
+        "previous": 24,
+        "current": 12,
+        "delta": -12,
+        "level": "NÍZKÉ RIZIKO",
+        "uncertainty": "STŘEDNÍ"
+      },
+      "fixes_applied_in_repo": [
+        {
+          "issue_id": "SEC-ROUTER-001",
+          "description": "Aktualizace react-router-dom z 6.30.1 (bun.lock) / 6.30.6 (package-lock.json) na 7.18.7; upraven import StaticRouter v src/entry-server.tsx.",
+          "repaired": true,
+          "verified": true,
+          "deployed": false,
+          "production_verified": false,
+          "verification_method": "security--dependency_scan (0 vulnerabilities in 13 prod deps), build-errors.log (build OK), vitest 3/3 PASS, Playwright 6 tras mobile+desktop"
+        },
+        {
+          "issue_id": "SEC-LOCKFILE-001",
+          "description": "Odstraněn zastaralý bun.lockb; bun.lock a package-lock.json sjednoceny na react-router-dom@7.18.7.",
+          "repaired": true,
+          "verified": true,
+          "deployed": false,
+          "production_verified": false,
+          "verification_method": "Kontrola souborů a verzí v obou lockfilech"
+        },
+        {
+          "issue_id": "SEC-HEADERS-001",
+          "description": "Přidán public/_headers s X-Content-Type-Options, Referrer-Policy, X-Frame-Options, Permissions-Policy a CSP (včetně Google Fonts, GA, OpenStreetMap a YouTube nocookie).",
+          "repaired": true,
+          "verified": true,
+          "deployed": false,
+          "production_verified": false,
+          "verification_method": "build OK, čeká na nasazení přes Netlify a ověření přes curl -I"
+        },
+        {
+          "issue_id": "CODE-LINT-001",
+          "description": "Opraveny 3 chyby ESLint v src/components/ui/textarea.tsx a tailwind.config.ts.",
+          "repaired": true,
+          "verified": true,
+          "deployed": false,
+          "production_verified": false,
+          "verification_method": "bun run lint (0 errors, 3 warnings)"
+        }
+      ],
+      "checks_2026_11_27": {
+        "AI_MODEL_COMPATIBILITY": {
+          "status": "NOT APPLICABLE",
+          "evidence": "V projektu nejsou žádná volání AI modelů ani odkazy na Claude Haiku 4.5 (ověřeno rg přes package.json, lockfily, src/, index.html)."
+        },
+        "CONNECTOR_PERMISSIONS": {
+          "status": "PASS",
+          "evidence": "standard_connectors--list_connections vrátil prázdný seznam (žádné aktivní konektory Cal.com/Ghost/Magento/Squarespace)."
+        },
+        "MCP_SERVER_ACCESS": {
+          "status": "PASS",
+          "evidence": "mcp--list_app_mcps vrátil 0 aktivních MCP serverů ve workspace."
+        },
+        "SUPPLY_CHAIN_STATUS": {
+          "status": "PASS",
+          "evidence": "security--dependency_scan: 0 zranitelností v 13 produkčních závislostech (bun.lock); node_modules/.bin/tsc -> ../typescript/bin/tsc (PASS); @waline/client, install-artifact-from-github a git-iss-creator@10.13.0 nepřítomny."
+        }
+      },
+      "ai_security_incidents": [],
+      "form_delivery_checks": [
+        {
+          "form_id": "contact-form",
+          "status": "NOT APPLICABLE",
+          "note": "Klientský mailto:spolek.galimatyas@seznam.cz bez serverového backendu a bez Netlify Forms."
+        }
+      ],
+      "seo_runtime_checks": {
+        "robots": "PASS (HTTP 200, neblokuje)",
+        "sitemap": "PASS (HTTP 200, 16/16 URL vrací HTTP 200)",
+        "not_found_404": "PASS (HTTP 404, česká stránka, noindex)"
+      },
+      "not_checked": [
+        "Netlify deploy ID, build logy, retence deployů a Untrusted deploys policy (chybí přístup do Netlify)",
+        "GitHub účet / Dependabot / oprávnění repozitáře (chybí přístup do GitHub administrace; v repu nejsou .github/workflows)",
+        "3x mobilní Lighthouse (LCP, INP, CLS, TBT, unused JS) a paměťový test React SPA",
+        "Kompatibilita prohlížečů Edge a Safari",
+        "Smluvní podmínky retence dat u externích AI poskytovatelů",
+        "Produkční ověření dnešních oprav (react-router-dom 7.18.7, public/_headers) – projeví se až po nasazení z GitHubu do Netlify"
+      ]
     }
   ],
   "verified_fixes": [
