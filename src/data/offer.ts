@@ -82,7 +82,7 @@ export const offer: OfferItem[] = [
       "Umělecké vzdělávání divadlem není jen pro extroverty. Pro děti, které se rády předvádějí, mluví nahlas a nebojí se. U nás najde místo každý, kdo chce objevovat svět kolem i sám sebe jinak než se to děje doma či ve škole. Jsme místem, kde se tvoří příběhy od počátku. Místem přátelství a divadelních úspěchů. Některé skupiny si více hrají, jiné více hrají pro někoho. To vše záleží na tobě a domluvě s námi.",
     courses: [
       {
-        title: "Připravit k odletu RAZ DVA TŘI! (hudebně-dramatická přípravka)",
+        title: "BEZ PARAVANU NEHRAJU (hudebně-dramatická přípravka)",
         audience: "MŠ a 1.–2. třída (5–8 let)",
         schedule: "Středa 14:30 – 16:00",
         text: "Hudebně-dramatická průprava. Prostřednictvím příběhů ze světa kouzel si děti osvojí základy dramatické výchovy. Budeme si hrát, zpívat, tančit a naučíme se společně fungovat jako kolektiv. To vše na pozadí příběhu, který nás bude celý rok provázet. A na konci roku výstup v Divadle Šumperk na velkém jevišti jako ta největší odměna pro malé začínající herce.",
@@ -96,7 +96,7 @@ export const offer: OfferItem[] = [
         images: [kdoSiHrajeImg],
       },
       {
-        title: "KDO HRAJE, JE FRAJER(KA)!",
+        title: "FRAJERKY",
         audience: "7.–9. třída (11–15 let)",
         schedule: "Středa 16:15 – 17:45",
         text: "Literárně dramatická průprava. Učitel vede děti prostřednictvím dramatických metod k prožitku, rozvoji fantazie, osobnostnímu růstu. Divadelní představení není v literárně dramatické průpravě hlavním cílem — hlavní je naučit se fungovat ve skupině, spolupracovat s kamarády, respektovat společná pravidla, hrát si. Skupina spolu funguje už několik let a má za sebou krajskou divadelní přehlídku v Olomouci s doporučením do celostátní přehlídky Dětská scéna ve Svitavách. A to již dvakrát za sebou. Skupina nyní nedobírá nové členy, jen na individuální domluvu.",

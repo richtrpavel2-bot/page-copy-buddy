@@ -1,3 +1,4 @@
+import besedaRijen from "@/assets/news/beseda-rijen-2026.jpg";
 import premiera512 from "@/assets/news/premiera-za-5-minut-12.jpg";
 import vyletSvobodin from "@/assets/news/vylet-svobodin-2026.jpg";
 import zazijStarobranskou from "@/assets/news/zazij-starobranskou-2026.jpg";
@@ -46,6 +47,16 @@ export interface NewsItem {
  * Pro přidání nové položky stačí zkopírovat jeden objekt na začátek seznamu.
  */
 export const news: NewsItem[] = [
+  {
+    id: "tam-kde-zacina-svet-beseda-2026",
+    title: "Tam, kde začíná svět – beseda",
+    date: "2026-10-25",
+    category: "Novinka",
+    location: "Galimatyáš, Starobranská 16, Šumperk",
+    excerpt:
+      "Neděle 25. 10. 2026 v 16 hodin. Beseda festivalu Zpátky ke kořenům o maloměstě a velkých ženách s hosty Zuzanou Pavlů, Máriou Kudelovou a Eliškou Svobodovou. Moderuje Veronika Šubrtová, večerem provede Lucie Kučerová, hudební doprovod Adam Trčka a Pavlína Trčková. Vstupné dobrovolné, rezervace SMS na 732 921 452.",
+    image: besedaRijen,
+  },
   {
     id: "vylet-vernirovice-svobodin-2026",
     title: "Pěší výlet z Verniřovic do Svobodína a zpět",

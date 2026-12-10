@@ -103,6 +103,12 @@ import zariBeseda26 from "@/assets/festival/zari/beseda-26.jpg";
 import zariBeseda27 from "@/assets/festival/zari/beseda-27.jpg";
 import zariBeseda28 from "@/assets/festival/zari/beseda-28.jpg";
 
+import rijenProgram from "@/assets/festival/rijen/program.jpg";
+import rijenBeseda from "@/assets/festival/rijen/akce-beseda.jpg";
+import rijenDrobnicka1 from "@/assets/festival/rijen/drobnicka-1.jpg";
+import rijenDrobnicka2 from "@/assets/festival/rijen/drobnicka-2.jpg";
+import rijenDrobnicka3 from "@/assets/festival/rijen/drobnicka-3.jpg";
+
 type AssetPointer = { url: string };
 
 const zariDivadloPhotos = Object.entries(
@@ -344,6 +350,21 @@ const festivalMonthsChronological: FestivalMonth[] = [
       ...zariDivadloPhotos,
       ...zariVyletPhotos,
     ],
+  },
+  {
+    id: "rijen-2026",
+    month: "Říjen 2026",
+    theme: "Ach, to maloměsto!",
+    annotation:
+      "Dívej se na svět s humorem a nadsázkou. Mysli velkoryse. Kde začíná tvůj velký svět? Je to na hranici tvého pozemku, tohoto města, Prahy, nebo Brna, za hranicemi této země? Ať už je to kdekoliv, máš se kam vracet? Já znám Frantu … i Karla. Jsou to dobří kluci, dokud o nich Máňa neřekne Božce. Stojaté vody se zčeří. Můžeš to pozorovat, hlavně se nepřidávej. Nakonec se totiž zase ustálí do své všední přehlednosti. A zítra? Zítra se zase sejdeme, poplácáme po ramenou, vděční, že se máme a jak nám to tu pěkně šlape.",
+    program: rijenProgram,
+    posters: [
+      { src: rijenBeseda, alt: "Tam, kde začíná svět – beseda 25. 10. 2026, Starobranská 16" },
+      { src: rijenDrobnicka1, alt: "Alfrédovy velké drobničky – Králův syn (říjen 2026)" },
+      { src: rijenDrobnicka2, alt: "Alfrédovy velké drobničky – Naše město (říjen 2026)" },
+      { src: rijenDrobnicka3, alt: "Alfrédovy velké drobničky – Monopol (říjen 2026)" },
+    ],
+    gallery: [],
   },
 ];
 
