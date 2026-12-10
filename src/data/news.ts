@@ -1,3 +1,8 @@
+import prejiTiKoncert from "@/assets/news/preji-ti-koncert-2026.jpg";
+import betlemskaHvezda from "@/assets/news/betlemska-hvezda-2026.jpg";
+import sumperkMladychHvezd from "@/assets/news/sumperk-mladych-hvezd-2026.jpg";
+import besedaListopad from "@/assets/news/beseda-listopad-2026.jpg";
+import krestPoesiomatu from "@/assets/news/krest-poesiomatu-2026.jpg";
 import besedaRijen from "@/assets/news/beseda-rijen-2026.jpg";
 import premiera512 from "@/assets/news/premiera-za-5-minut-12.jpg";
 import vyletSvobodin from "@/assets/news/vylet-svobodin-2026.jpg";
@@ -47,6 +52,56 @@ export interface NewsItem {
  * Pro přidání nové položky stačí zkopírovat jeden objekt na začátek seznamu.
  */
 export const news: NewsItem[] = [
+  {
+    id: "preji-ti-vanocni-koncert-2026",
+    title: "Přeji ti… – vánoční koncert",
+    date: "2026-12-14",
+    category: "Představení",
+    location: "Společenské středisko Sever, Temenická 5, Šumperk",
+    excerpt:
+      "Pondělí 14. 12. 2026 v 18 hodin. Vánoční koncert sólových zpěváků a sboru z pěvecké třídy MgA. Lucie Kučerové z umělecké platformy Galimatyáš. Přijďte, třeba uslyšíte vánoční vzkaz určený právě vám. Hudební spolupráce Martin Strachota a Alois Pospíšil. Vstupné dobrovolné.",
+    image: prejiTiKoncert,
+  },
+  {
+    id: "kam-se-podela-betlemska-hvezda-2026",
+    title: "Kam se poděla Betlémská hvězda?",
+    date: "2026-12-13",
+    category: "Představení",
+    location: "Galimatyáš, Starobranská 16, Šumperk",
+    excerpt:
+      "Neděle 13. 12. 2026 v 17 hodin. Rodinné divadelní představení pro všechny, co se chtějí naladit na nadcházející adventní čas. Akce je poděkováním všem, kdo se podíleli na festivalu Zpátky ke kořenům – divákům, hostům i tvůrcům. Hrají a zpívají Lucie Kučerová a Tereza Karlíková. Vstupné dobrovolné.",
+    image: betlemskaHvezda,
+  },
+  {
+    id: "sumperk-mladych-hvezd-2026",
+    title: "Šumperk mladých hvězd",
+    date: "2026-11-23",
+    category: "Představení",
+    location: "Divadlo Šumperk Hrádek",
+    excerpt:
+      "Pondělí 23. 11. 2026 v 18 hodin. Dvě neobvyklé divadelní formy v podání skupin Galimatyáše: nonverbální absurdní tragikomedie Viktorie musí zemřít! (Divadovádidlo), která reprezentovala Šumperk a Olomoucký kraj na Jiráskově Hronově 2026, a divadlo poezie Jen jestli si nevymejšlíš podle knihy Shela Silversteina (Frajerky). Vstupné 150 Kč v předprodeji Divadla Šumperk.",
+    image: sumperkMladychHvezd,
+  },
+  {
+    id: "mladi-na-kridlech-beseda-2026",
+    title: "Mládí na křídlech – beseda",
+    date: "2026-11-22",
+    category: "Novinka",
+    location: "Galimatyáš, Starobranská 16, Šumperk",
+    excerpt:
+      "Neděle 22. 11. 2026 v 16 hodin. Beseda festivalu Zpátky ke kořenům s mladými talenty, kteří projasňují naše město: František Hošek, Klára Štodtová a Vojtěch Nimmerrichter. Moderuje Veronika Šubrtová, průvodní slovo Vendelín Vočka, hudební doprovod Eduard Ficek. Vstupné dobrovolné.",
+    image: besedaListopad,
+  },
+  {
+    id: "krest-poesiomatu-2026",
+    title: "Křest Poesiomatu",
+    date: "2026-11-14",
+    category: "Novinka",
+    location: "U Poesiomatu, Šumperk (GPS 49.9663853N, 16.9712194E)",
+    excerpt:
+      "Sobota 14. 11. 2026 ve 13 hodin. Slavnostní pokřtění a znovuoživení místa, které dýchá v koutu zapomenutého Šumperka, se skupinou Frajerky. Průvodní slovo Lucie Kučerová, slavnostní fanfára Hynek Šinkovský.",
+    image: krestPoesiomatu,
+  },
   {
     id: "tam-kde-zacina-svet-beseda-2026",
     title: "Tam, kde začíná svět – beseda",

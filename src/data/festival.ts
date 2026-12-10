@@ -109,6 +109,15 @@ import rijenDrobnicka1 from "@/assets/festival/rijen/drobnicka-1.jpg";
 import rijenDrobnicka2 from "@/assets/festival/rijen/drobnicka-2.jpg";
 import rijenDrobnicka3 from "@/assets/festival/rijen/drobnicka-3.jpg";
 
+import listopadProgram from "@/assets/festival/listopad/program.jpg";
+import listopadPoesiomat from "@/assets/festival/listopad/akce-poesiomat.jpg";
+import listopadBeseda from "@/assets/festival/listopad/akce-beseda.jpg";
+import listopadDivadlo from "@/assets/festival/listopad/akce-divadlo.jpg";
+
+import prosinecProgram from "@/assets/festival/prosinec/program.jpg";
+import prosinecPredstaveni from "@/assets/festival/prosinec/akce-predstaveni.jpg";
+import prosinecKoncert from "@/assets/festival/prosinec/akce-koncert.jpg";
+
 type AssetPointer = { url: string };
 
 const zariDivadloPhotos = Object.entries(
@@ -363,6 +372,33 @@ const festivalMonthsChronological: FestivalMonth[] = [
       { src: rijenDrobnicka1, alt: "Alfrédovy velké drobničky – Králův syn (říjen 2026)" },
       { src: rijenDrobnicka2, alt: "Alfrédovy velké drobničky – Naše město (říjen 2026)" },
       { src: rijenDrobnicka3, alt: "Alfrédovy velké drobničky – Monopol (říjen 2026)" },
+    ],
+    gallery: [],
+  },
+  {
+    id: "listopad-2026",
+    month: "Listopad 2026",
+    theme: "Šumperk mladých",
+    annotation:
+      "Dívám se na své děti a přemýšlím. Má to cenu, aby se sem po vysoké vracely? Šumperk, Jeseníky, konec světa. To velký svět na ně čeká s otevřenou náručí. Křídla nestříhám. Tak si leťte. Ale kořeny máte pevně v zemi a až se sem vrátíte, z konce světa se stane jeho začátek. Polapeni ve smyčce nekonečna, hledím jak Uroboros pojídá svůj ocas. A až sem vrátíte, budeme všichni vědět, že všude je dobře, ale doma je doma.",
+    program: listopadProgram,
+    posters: [
+      { src: listopadPoesiomat, alt: "Křest Poesiomatu – 14. 11. 2026 ve 13 hodin, u Poesiomatu" },
+      { src: listopadBeseda, alt: "Mládí na křídlech – beseda 22. 11. 2026, Starobranská 16" },
+      { src: listopadDivadlo, alt: "Šumperk mladých hvězd – 23. 11. 2026, Divadlo Šumperk Hrádek" },
+    ],
+    gallery: [],
+  },
+  {
+    id: "prosinec-2026",
+    month: "Prosinec 2026",
+    theme: "Šumperk – Vánoční brána Jeseníků otevřena",
+    annotation:
+      "My věříme na kouzla. My věříme na pohádky. Tak zavři oči a nestyď se snít. Všichni jsme dětmi, co chtějí si hrát. Tak zveme tě naposledy do našeho světa. Lehni si pod strom, který právě rozkvétá. V příštím roce pak společně otrháme plody v dalším cyklu umělecké platformy Galimatyáš.",
+    program: prosinecProgram,
+    posters: [
+      { src: prosinecPredstaveni, alt: "Kam se poděla Betlémská hvězda? – 13. 12. 2026 v 17 hodin, Starobranská 16" },
+      { src: prosinecKoncert, alt: "Přeji ti… – vánoční koncert 14. 12. 2026 v 18 hodin, Společenské středisko Sever" },
     ],
     gallery: [],
   },
