@@ -1,3 +1,4 @@
+import tablo2026 from "@/assets/news/tablo-2026-2027.jpg";
 import prejiTiKoncert from "@/assets/news/preji-ti-koncert-2026.jpg";
 import betlemskaHvezda from "@/assets/news/betlemska-hvezda-2026.jpg";
 import sumperkMladychHvezd from "@/assets/news/sumperk-mladych-hvezd-2026.jpg";
@@ -52,6 +53,15 @@ export interface NewsItem {
  * Pro přidání nové položky stačí zkopírovat jeden objekt na začátek seznamu.
  */
 export const news: NewsItem[] = [
+  {
+    id: "tablo-galimatyas-2026-2027",
+    title: "Galimatyáš ve všech žánrech – naše tablo 2026–2027",
+    date: "2026-12-12",
+    category: "Novinka",
+    excerpt:
+      "Máme nové tablo! Letos jsme se vyfotili napříč žánry: Frajerky jako kriminální drama, DivaDivy jako historické drama, Divadovádidlo jako absurdní drama, Tak uvidíme! jako fantasy, Tvaroh(r)y jako teenage comedy, Drama za oponou jako detektivka a Bez paravanu nehraju jako pohádka. Nechybí ani trocha sci-fi.",
+    image: tablo2026,
+  },
   {
     id: "preji-ti-vanocni-koncert-2026",
     title: "Přeji ti… – vánoční koncert",
